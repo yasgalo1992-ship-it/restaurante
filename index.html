@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurante Sabor do Sol</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #fffaf5;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #c0392b;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .sobre {
+      text-align: center;
+    }
+
+    .sobre h2 {
+      margin-bottom: 20px;
+      color: #c0392b;
+    }
+
+    .cardapio {
+      background-color: #fff;
+    }
+
+    .itens {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .item {
+      background-color: #fffaf5;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .item h3 {
+      color: #c0392b;
+      margin-bottom: 10px;
+    }
+
+    .contato {
+      text-align: center;
+      background-color: #fbeee6;
+    }
+
+    footer {
+      background-color: #c0392b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div>
+      <h1>Sabor do Sol</h1>
+      <p>Cozinha caseira com um toque especial ☀️</p>
+    </div>
+  </header>
+
+  <section id="sobre" class="sobre">
+    <h2>Sobre Nós</h2>
+    <p>
+      O Restaurante Sabor do Sol nasceu em 2015 com a missão de levar comida
+      simples, saborosa e feita com amor. Usamos ingredientes frescos e receitas
+      que atravessam gerações.
+    </p>
+  </section>
+
+  <section id="cardapio" class="cardapio">
+    <h2 style="text-align:center; color:#c0392b; margin-bottom:40px;">Cardápio</h2>
+    <div class="itens">
+      <div class="item">
+        <h3>Feijoada Completa</h3>
+        <p>Feijão preto, carnes selecionadas, arroz, couve e farofa.</p>
+        <strong>R$ 39,90</strong>
+      </div>
+      <div class="item">
+        <h3>Frango Grelhado</h3>
+        <p>Acompanhado de legumes salteados e purê de batata.</p>
+        <strong>R$ 29,90</strong>
+      </div>
+      <div class="item">
+        <h3>Macarrão ao Molho Branco</h3>
+        <p>Massa artesanal com molho cremoso e queijo parmesão.</p>
+        <strong>R$ 27,90</strong>
+      </div>
+      <div class="item">
+        <h3>Suco Natural</h3>
+        <p>Laranja, limão ou abacaxi com hortelã.</p>
+        <strong>R$ 8,00</strong>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <h2 style="color:#c0392b; margin-bottom:20px;">Contato</h2>
+    <p>📍 Rua das Palmeiras, 123 - Centro</p>
+    <p>📞 (82) 99999-9999</p>
+    <p>⏰ Seg a Dom: 11h às 22h</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Restaurante Sabor do Sol - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
